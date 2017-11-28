@@ -100,11 +100,36 @@ Here's a list of bruiser's extensions:<br/>
   **prototype:** [uint history_size]<br/>
   **return value:** none<br/>
 
-* name: showsource() proto: showsource(1,5,"test.cpp") description: shows the source code for the given range and filename prototype: [uint beginline, uint endline, string filename] return value: returns a string array of the returned source file 
-* name: extractmutagen() proto: extractmutagen("test.cpp") description: runs m0 on the source(s) prototype: [string] return value: pid 
-* name: strainrecognition() proto:  description:  prototype:  return value:  
-* name: setmakepath() proto: setmakepath("../../myproject") description: tells bruiser where to execute the make command run from make() prototype: string return value: none 
-* name: run() proto: run("myexecutable") description: runs the mutant prototype: string return value: return value 
+* **showsource**<br/>
+  **proto:** showsource(1,5,"test.cpp")<br/>
+  **description:** shows the source code for the given range and filename<br/>
+  **prototype:** [uint beginline, uint endline, string filename]<br/>
+  **return value:** returns a string array of the returned source file<br/>
+
+* **extractmutagen**<br/>
+  **proto:** extractmutagen("test.cpp")<br/>
+  **description:** runs m0 on the source(s)<br/>
+  **prototype:** [string]<br/>
+  **return value:** pid<br/>
+
+* **strainrecognition**<br/> 
+  **proto:**<br/>
+  **description:**<br/>
+  **prototype:**<br/>
+  **return value:**<br/>
+
+* **setmakepath**<br/> 
+  **proto:** setmakepath("../../myproject")<br/>
+  **description:** tells bruiser where to execute the make command run from make()<br/>
+  **prototype:** string<br/>
+  **return value:** none<br/>
+
+* **run**<br/>
+  **proto:** run("myexecutable")<br/>
+  **description:** runs the mutant<br/>
+  **prototype:** string<br/>
+  **return value:** return value<br/>
+
 * name: setbinpath() proto: setbinpath("bin_path") description: sets the binary path for mutant executable prototype: string return value: none 
 * name: getbinpath() proto: getbinpath() description: gets the binary path for mutant executable prototype: none return value: string 
 * name: getmakepath() proto: getmakepath() description: gets the make path for mutant executable prototype: none return value: string 
