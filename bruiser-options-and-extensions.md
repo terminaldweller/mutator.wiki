@@ -130,11 +130,50 @@ Here's a list of bruiser's extensions:<br/>
   **prototype:** string<br/>
   **return value:** return value<br/>
 
-* name: setbinpath() proto: setbinpath("bin_path") description: sets the binary path for mutant executable prototype: string return value: none 
-* name: getbinpath() proto: getbinpath() description: gets the binary path for mutant executable prototype: none return value: string 
-* name: getmakepath() proto: getmakepath() description: gets the make path for mutant executable prototype: none return value: string 
-* name: getpaths() proto: getpaths() description: gets the currently loaded paths that bruiser looks through prototype: none return value: array of strings 
-* name: getsourcefiles() proto: getsourcefiles() description: gets the currently loaded source files that bruiser will look through prototype: none return value: array of strings 
-* name: changedirectory() proto: changedirectory() description: changes bruiser's working directory. only use it when you know what you are doing. prototype: destination directory, [string] return value: return value 
-* name: pwd() proto: pwd() description: pwd prototype:  return value:  
-* name: objload() proto: objload("main", "../bfd/test/test.so") description: load the compiled functions into bruiser prototype: string return value: success or failure 
+* **setbinpath**<br/>
+  **proto:** setbinpath("bin_path")<br/>
+  **description:** sets the binary path for mutant executable<br/>
+  **prototype:** string<br/>
+  **return value:** none<br/>
+
+* **getbinpath**<br/>
+  **proto:** getbinpath()<br/>
+  **description:** gets the binary path for mutant executable<br/>
+  **prototype:** none<br/>
+  **return value:** string<br/>
+
+* **getmakepath**<br/>
+  **proto:** getmakepath()<br/>
+  **description:** gets the make path for mutant executable<br/>
+  **prototype:** none<br/>
+  **return value:** string<br/>
+
+* **getpaths**<br/>
+  **proto:** getpaths()<br/>
+  **description:** gets the currently loaded paths that bruiser looks through<br/>
+  **prototype:** none<br/>
+  **return value:** array of strings<br/>
+
+* **getsourcefiles**<br/>
+  **proto:** getsourcefiles()<br/>
+  **description:** gets the currently loaded source files that bruiser will look through<br/>
+  **prototype:** none<br/>
+  **return value:** array of strings<br/>
+
+* **changedirectory**<br/>
+  **proto:** changedirectory()<br/>
+  **description:** changes bruiser's working directory. only use it when you know what you are doing.<br/>
+  **prototype:** destination directory, [string]<br/>
+  **return value:** return value<br/>
+
+* **pwd**<br/>
+  **proto:** pwd()<br/>
+  **description:** pwd<br/>
+  **prototype:**<br/>
+  **return value:**<br/>
+
+* **objload**<br/>
+  **proto:** objload("main", "../bfd/test/test.so")<br/>
+  **description:** load the compiled functions into bruiser<br/>
+  **prototype:** string<br/>
+  **return value:** success or failure<br/>
