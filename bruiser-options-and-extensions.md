@@ -40,7 +40,11 @@ Here's a list of bruiser's extensions:<br/>
   **prototype:** none<br/>
   **return value:** returns the rewritten source code as a string<br/>
 
-* name: clear() proto: clear() description: clears the terminal prototype:  return value: none 
+* **clear**<br/>
+  **proto:** clear()<br/>
+  **description:** clears the terminal<br/>
+  **prototype:**<br/>
+  **return value:** none<br/>
 * name: history() proto:  description: prints bruiser's history prototype:  return value: none 
 * name: ! proto:  description: prints the command from history prototype:  return value: none 
 * name: Vars() proto:  description: lists all available variable declarations prototype: none return value: returns a string array of the variable declarations 
