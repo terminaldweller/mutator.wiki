@@ -33,7 +33,13 @@ Here's a list of bruiser's extensions:<br/>
   the default location<br/>
   **prototype:**<br/>
   **return value:** tinyxml2::XMLError<br/>
-* name: hijackmain() proto: hijackmain() description: runs a specific matcher that replaces the main with a new main prototype: none return value: returns the rewritten source code as a string 
+
+* **hijackmain**<br/>
+  **proto:** hijackmain()<br/>
+  **description:** runs a specific matcher that replaces the main with a new main<br/>
+  **prototype:** none<br/>
+  **return value:** returns the rewritten source code as a string<br/>
+
 * name: clear() proto: clear() description: clears the terminal prototype:  return value: none 
 * name: history() proto:  description: prints bruiser's history prototype:  return value: none 
 * name: ! proto:  description: prints the command from history prototype:  return value: none 
