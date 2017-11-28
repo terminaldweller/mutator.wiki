@@ -82,9 +82,24 @@ Here's a list of bruiser's extensions:<br/>
   **prototype:** none<br/>
   **return value:** returns a string array of the array declarations<br/>
 
-* name: Unions() proto:  description: lists all available union declarations prototype: none return value: returns a string array of the union declarations 
-* name: make() proto: make("all") description: runs your make command prototype:  return value:  
-* name: historysize() proto: historysize(200) description: sets the history size prototype: [uint history_size] return value: none 
+* **Unions**<br/>
+  **proto:** Unoins()<br/>
+  **description:** lists all available union declarations<br/>
+  **prototype:** none<br/>
+  **return value:** returns a string array of the union declarations<br/>
+
+* **make**<br/>
+  **proto:** make("all")<br/>
+  **description:** runs your make command<br>
+  **prototype:**<br/>
+  **return value:**<br/>
+
+* **historysize**<br/>
+  **proto:** historysize(200)<br/>
+  **description:** sets the history size<br/>
+  **prototype:** [uint history_size]<br/>
+  **return value:** none<br/>
+
 * name: showsource() proto: showsource(1,5,"test.cpp") description: shows the source code for the given range and filename prototype: [uint beginline, uint endline, string filename] return value: returns a string array of the returned source file 
 * name: extractmutagen() proto: extractmutagen("test.cpp") description: runs m0 on the source(s) prototype: [string] return value: pid 
 * name: strainrecognition() proto:  description:  prototype:  return value:  
