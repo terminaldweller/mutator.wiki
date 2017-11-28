@@ -27,7 +27,12 @@ Here's a list of bruiser's extensions:<br/>
   **prototype:** None<br/>
   **return value:** None<br/>
 
-* name: readxmlfile() proto: readxmlfile("myxml.xml") description: bruiser reads the specified xml file, if no argument is provided bruiser tries to read the m0 report at the default location prototype:  return value: tinyxml2::XMLError 
+* **readxmlfile**<br/>
+  **proto:** readxmlfile("myxml.xml")<br/>
+  **description:** bruiser reads the specified xml file, if no argument is provided bruiser tries to read the m0 report at 
+  the default location<br/>
+  **prototype:**<br/>
+  **return value:** tinyxml2::XMLError<br/>
 * name: hijackmain() proto: hijackmain() description: runs a specific matcher that replaces the main with a new main prototype: none return value: returns the rewritten source code as a string 
 * name: clear() proto: clear() description: clears the terminal prototype:  return value: none 
 * name: history() proto:  description: prints bruiser's history prototype:  return value: none 
