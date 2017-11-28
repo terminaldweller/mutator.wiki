@@ -4,10 +4,10 @@ bruiser's language is Lua 5.3.1. You do get full Lua functionality plus history,
 ## Extensions
 Here's a list of bruiser's extensions:<br/>
 * help<br/>
-  proto: help()<br/>
-  description: display general help<br/>
-  prototype: none<br/>
-  return value: none<br/>
+  **proto:** help()<br/>
+  **description:** display general help<br/>
+  **prototype:** none<br/>
+  **return value:** none<br/>
 
 * **quit**
 * proto: quit()
