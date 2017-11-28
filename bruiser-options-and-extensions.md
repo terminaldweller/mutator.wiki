@@ -45,10 +45,25 @@ Here's a list of bruiser's extensions:<br/>
   **description:** clears the terminal<br/>
   **prototype:**<br/>
   **return value:** none<br/>
-* name: history() proto:  description: prints bruiser's history prototype:  return value: none 
-* name: ! proto:  description: prints the command from history prototype:  return value: none 
-* name: Vars() proto:  description: lists all available variable declarations prototype: none return value: returns a string array of the variable declarations 
-* name: Funcs() proto:  description: lists all available function declarations prototype: none return value: returns a string array of the function declarations 
+
+* **history**<br/>
+  **proto:** history()<br/>
+  **description:** prints bruiser's history<br/>
+  **prototype:** <br/>
+  **return value:** none<br/>
+
+* **Vars**<br/>
+  **proto:** Vars()<br/>
+  **description:** lists all available variable declarations<br/>
+  **prototype:** none<br/>
+  **return value:** returns a string array of the variable declarations<br/>
+
+* **Funcs**<br/>
+  **proto: Funcs()**<br/>
+  **description:** lists all available function declarations<br/>
+  **prototype:** none<br/>
+  **return value:** returns a string array of the function declarations<br/>
+
 * name: Classess() proto:  description: lists all available class declarations prototype: none return value: returns a string array of the class declarations 
 * name: Structs() proto:  description: lists all available struct declarations prototype: none return value: returns a string array of the structure declarations 
 * name: Arrays() proto:  description: lists all available array declarations prototype: none return value: returns a string array of the array declarations 
