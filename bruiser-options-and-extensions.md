@@ -6,6 +6,7 @@ Here's a list of bruiser's extensions:<br/>
 *description: display general help 
 *prototype: none 
 *return value: none 
+
 2.**quit** 
 * proto: quit() 
 *description: quit bruiser 
