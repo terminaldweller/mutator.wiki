@@ -59,14 +59,29 @@ Here's a list of bruiser's extensions:<br/>
   **return value:** returns a string array of the variable declarations<br/>
 
 * **Funcs**<br/>
-  **proto: Funcs()**<br/>
+  **proto:** Funcs()<br/>
   **description:** lists all available function declarations<br/>
   **prototype:** none<br/>
   **return value:** returns a string array of the function declarations<br/>
 
-* name: Classess() proto:  description: lists all available class declarations prototype: none return value: returns a string array of the class declarations 
-* name: Structs() proto:  description: lists all available struct declarations prototype: none return value: returns a string array of the structure declarations 
-* name: Arrays() proto:  description: lists all available array declarations prototype: none return value: returns a string array of the array declarations 
+* **Classess**<br/>
+  **proto:** Classes()<br/>
+  **description:** lists all available class declarations<br/>
+  **prototype:** none<br/>
+  **return value:** returns a string array of the class declarations<br/>
+
+* **Structs**<br/> 
+  **proto:** Structs()<br/>
+  **description:** lists all available struct declarations<br/>
+  **prototype:** none<br/>
+  **return value:** returns a string array of the structure declarations<br/>
+
+* **Arrays**<br/> 
+  **proto:** Arrays()<br/>
+  **description:** lists all available array declarations<br/>
+  **prototype:** none<br/>
+  **return value:** returns a string array of the array declarations<br/>
+
 * name: Unions() proto:  description: lists all available union declarations prototype: none return value: returns a string array of the union declarations 
 * name: make() proto: make("all") description: runs your make command prototype:  return value:  
 * name: historysize() proto: historysize(200) description: sets the history size prototype: [uint history_size] return value: none 
