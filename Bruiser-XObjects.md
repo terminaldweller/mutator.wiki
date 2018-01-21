@@ -1,0 +1,20 @@
+First lets talk about what we mean when we say Xobject in this context.<br/>
+An Xobject is a function's compiled code(machine language code) that is extracted from a shared object library.
+You can load the function codes into bruiser, and then call them in from lua. Bruiser is not a library so this functionality is only limited to lua code that is being interpreted by bruiser.
+Here are some example calls you can make to get the function names, function code, global var names and global var sizes:<br/>
+```lua
+
+-- get the .so object names in a table
+objload("elf_get_obj_names", "../bfd/test/test.so", "symbol_list")
+
+-- get the .so object sizes in a table
+objload("elf_get_obj_sizes", "../bfd/test/test.so", "symbol_list")
+
+-- get the .so function names in a table
+objload("elf_get_func_names", "../bfd/test/test.so", "symbol_list")
+
+-- get the .so function code in a table of tables
+objload("elf_get_func_code", "../bfd/test/test.so", "code_list")
+
+
+```
