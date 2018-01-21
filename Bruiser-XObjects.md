@@ -24,6 +24,7 @@ Suppose we have the following C function in a shared library:<br>
 int add2(int a, int b) {return a+b;}
 
 ```
+And we want to call this function from lua.<br/>
 
 If we define a convenience function to return the code for a function by name like this:<br/> 
 ```lua
@@ -44,3 +45,11 @@ function codeTableByName_number(name)
 end
 
 ```
+Then we can get the code and register it on bruiser and then call it like so:<br/>
+```lua
+local add2_code = codeTableByName_number("'add2'")
+xobjregister(add2_code, "add2")
+a=xcall(2,{"uint32","uint32"},"uint32",0, {30,20}
+```
+`xobjregister` will register a function as an executable in bruiser. The first argument is the actual code of the function. The second argument is the name that's gonna be associated with that specific Xobject.<br/>
+`xcall` will call the Xobject and return the result of the call if there is any. The arguments are the number of input arguments to pass to the function, the types of the arguments as strings, the return type as string, the index of the xobj in the bruiser space the obj is being kept in and finally the actual values to be passed on to the function.<br/>
