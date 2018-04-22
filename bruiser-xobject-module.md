@@ -6,6 +6,7 @@ To prevent any confusions, in this wiki entry, objects are objects as defined in
 SO is short for shared object library.<br/>
 
 Here's a list of the functions currently available:<br/>
+
 getSO() :<br/>
 Read in the shared object library's full name(i.e directory and name).
 
