@@ -6,15 +6,15 @@ The module's source file is `/bruiser/lua-scripts/xobj.lua`.<br>
 The module's name that you would need to use in lua is `xobj`.<br/>
 
 Here's a list of the functions currently available:
-getSO()
-getGlobalTable()
-printObjNames()
-printObjSizes()
-printFuncNames()
-printFuncCode()
-findMain()
-codeTables()
-codeTableByName()
+getSO()<br/>
+getGlobalTable()<br/>
+printObjNames()<br/>
+printObjSizes()<br/>
+printFuncNames()<br/>
+printFuncCode()<br/>
+findMain()<br/>
+codeTables()<br/>
+codeTableByName()<br/>
 codeTableByName_number()
 printFuncSizes()
 getTextSection()
