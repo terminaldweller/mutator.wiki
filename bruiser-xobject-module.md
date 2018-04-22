@@ -1,9 +1,9 @@
-The xobjs module mostly provides convenience and/or lazy functions to access the Xobj functionality.
+The xobjs module mostly provides convenience and/or lazy functions to access `load.py` from lua.<br/>
 
 The module's source file is `/bruiser/lua-scripts/xobj.lua`.<br>
 The module's name that you would need to use in lua is `xobj`.<br/>
 
-Here's a list of the functions currently available:
+Here's a list of the functions currently available:<br/>
 getSO()<br/>
 getGlobalTable()<br/>
 printObjNames()<br/>
