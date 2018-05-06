@@ -1,5 +1,10 @@
 bruiser's language is Lua 5.3.1. You do get full Lua functionality plus history, tab-completion and suggestions.<br>
 ## CLI Options
+`--lua` run a lua script in non-interactive mode.
+`--keepalive` drop to cli after the script running in non-interactive mode finishes execution.
+`--luadefault` where to look for the default script to run before running user scripts.
+`--src` whether bruiser should expect to get a source file as input.
+`--verbose` verbose.
 
 ## Extensions
 Here's a list of bruiser's extensions:<br/>
