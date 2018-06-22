@@ -1,6 +1,6 @@
 The lazy constructors are inside wasm.lua.
 ```lua
-wasm = require("wasm")
+local wasm = require("wasm")
 ```
 ## __init_expr_t__:
 
